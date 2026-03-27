@@ -14,9 +14,8 @@ export default class TaskList extends LightningElement {
     get CompletedTasks(){
         return this.tasks.filter(item => item.Done__c == true);
     }
-    renderedCallback()
-    {
-        this.retrieveTasks();
+    connectedCallback() {
+        this.retrieveTasks(); 
     }
     retrieveTasks()
     {
@@ -32,7 +31,7 @@ export default class TaskList extends LightningElement {
     {
         markDone({taskId: id})
         .then(result => {
-            console.log(result);
+            this.retrieveTasks(); 
         })
         .catch(error => {
             console.log(error);
