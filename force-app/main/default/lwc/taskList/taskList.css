@@ -1,0 +1,34 @@
+.container {
+    width: 60%;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 5px;
+}
+
+table {
+    width: 40%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+th {
+    font-size: 26px;
+    font-weight: 500;
+}
+
+.task {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 10px auto;
+    padding: 10px;
+    width: 130px;
+    border-radius: 5px;
+    background-color: rgb(255, 140, 0);
+}
+
+.text {
+    font-size: 20px;
+    font-weight: 500;
+}

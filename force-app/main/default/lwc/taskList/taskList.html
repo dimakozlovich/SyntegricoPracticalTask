@@ -1,0 +1,41 @@
+<template>
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>In Progress</th>
+                </tr>
+            </thead>
+            <tbody>
+                <template for:each={InProgressTasks} for:item="task">
+                    <tr key={task.Id}>
+                        <td>
+                            <div class="task inProgress">
+                                <div class="text">{task.Subject__c}</div>
+                                <lightning-button variant="success" data-id={task.Id} label="Выполнено" title="Successful action" onclick={handleDoneTask} class="slds-m-left_x-small"></lightning-button>
+                            </div>
+                        </td>
+                    </tr>
+                </template>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+                <tr>
+                    <th>Done</th>
+                </tr>
+            </thead>
+            <tbody>
+                <template for:each={CompletedTasks} for:item="task">
+                    <tr key={task.Id}>
+                        <td>
+                            <div class="task completed">
+                                <div class="text">{task.Subject__c}</div>
+                            </div>
+                        </td>
+                    </tr>
+                </template>
+            </tbody>
+        </table>
+    </div>
+</template>

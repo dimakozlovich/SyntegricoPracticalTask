@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "c:/Users/kosty/OneDrive/Desktop/syntegrico/syntegricoIntership"
+    }
+  ],
+  "settings": {
+    "eslint.workingDirectories": [
+      "c:/Users/kosty/OneDrive/Desktop/syntegrico/syntegricoIntership"
+    ],
+    "eslint.validate": [
+      "javascript",
+      "typescript"
+    ],
+    "eslint.options": {
+      "overrideConfigFile": "c:\\Users\\kosty\\OneDrive\\Desktop\\syntegrico\\syntegricoIntership\\.eslintrc.json"
+    }
+  }
+}
