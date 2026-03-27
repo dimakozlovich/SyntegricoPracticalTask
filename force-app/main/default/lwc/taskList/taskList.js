@@ -6,40 +6,40 @@ export default class TaskList extends LightningElement {
     
     @track tasks = [];
 
-    get InProgressTasks() {
+
+    get InProgressTasks()
+    {
         return this.tasks.filter(item => item.Done__c == false);
     }
-
-    get CompletedTasks() {
+    get CompletedTasks(){
         return this.tasks.filter(item => item.Done__c == true);
     }
-
-    renderedCallback() {
+    renderedCallback()
+    {
         this.retrieveTasks();
     }
-
-    retrieveTasks() {
+    retrieveTasks()
+    {
         getTasks()
-            .then(result => {
-                this.tasks = result;
-            })
-            .catch(error => {
-                console.log(error);
-            });
+        .then(result => {
+            this.tasks = result;
+        })
+        .catch(error => {
+            console.log(error);
+        });
     }
-
-    updateTask(id) {
-        markDone({ taskId: id })
-            .then(result => {
-                this.retrieveTasks();
-                console.log(result);
-            })
-            .catch(error => {
-                console.log(error);
-            });
+    updateTask(id)
+    {
+        markDone({taskId: id})
+        .then(result => {
+            console.log(result);
+        })
+        .catch(error => {
+            console.log(error);
+        });
     }
-
-    handleDoneTask(event) {
+    handleDoneTask(event)
+    {
         const taskId = event.target.dataset.id;
         this.updateTask(taskId);
     }
